@@ -111,7 +111,7 @@ body{
     margin: 10px;
     background: white;
     box-shadow: 1px 1px 5px 0px rgba(0, 0, 0, 0.238);
-     border: none;
+    border: none;
     border-radius: 50px;
     width: 80%;
     height: 70px;
@@ -154,7 +154,7 @@ h1{
     padding: 20px;
     margin-left: 50px;
     background: white;
-    color: black;
+    color: gray;
 
 }
 .para1{
